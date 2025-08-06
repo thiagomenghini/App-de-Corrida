@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-ride-bot",
+  "version": "1.0.0",
+  "description": "Bot de corridas para Planalto da Serra-MT",
+  "type": "module",
+  "main": "whatsapp-ride-bot.js",
+  "scripts": { "start": "node whatsapp-ride-bot.js" },
+  "license": "MIT",
+  "dependencies": {
+
+    "whatsapp-web.js": "^1.31.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
